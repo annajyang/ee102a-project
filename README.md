@@ -7,6 +7,7 @@ Anna Yang & David Hu
 - Convolution
 - High pass, low pass, band pass filtering
 - Sampling & interpolation
+- Modulation & frequency multiplexing
 
 ## Deliverables:
 - One program that takes in 3 user drawings and converts them from 2-D drawings into an audio file that encodes oscilloscope cursor position into L and R channels. The three drawings will also be frequency multiplexed in the frequency domain. The program uses sampling and interpolation to generate the audio file. If time, we will add a slider for the user to customize sampling rate & options for interpolation method (nearest neighbor, linear, quadratic, cubic, etc).
@@ -15,6 +16,13 @@ Anna Yang & David Hu
 
 ## Methods:
 Both programs will be written in python, audio files will be stereo .wav format.
+
+## Modulation
+
+- Limit each drawing's x/y signals to 1 kHz, then multiply them by a cosine carrier at 3, 7, or 11 kHz.
+- This puts the drawings in separate bands: 2–4, 6–8, and 10–12 kHz.
+- Add the modulated x signals into the left channel and the y signals into the right.
+- To recover a drawing, multiply by twice its carrier cosine, then low-pass filter at 1 kHz.
 
 ## Project structure
 
