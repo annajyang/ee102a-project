@@ -49,9 +49,12 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Run the placeholder entry points from the project root:
+Run from the project root:
 
 ```bash
 python drawings-to-audio/main.py
 python audio-to-oscilloscope/main.py
 ```
+
+- The encoder saves `drawings.wav`; the decoder reads it and plots the three drawings.
+- Keep the carrier frequencies, bandwidth, and loop frequency the same in both programs.
